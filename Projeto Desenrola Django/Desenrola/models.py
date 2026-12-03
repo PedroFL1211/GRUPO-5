@@ -31,7 +31,7 @@ class Usuario(models.Model):
     user = models.OneToOneField(User, on_delete=models.CASCADE, null=True)
     nome = models.CharField(max_length=100)
     cidade = models.CharField(max_length=100)
-    bio = models.TextField(max_length=200)
+    bio = models.TextField(max_length=200,blank=True, null=True, default="")
     formato_troca = models.CharField(max_length=20, choices=FORMATO_CHOICES, default='Flexível')
     whatsapp = models.CharField(max_length=20, blank=True)
     data_cadastro = models.DateTimeField(auto_now_add=True)

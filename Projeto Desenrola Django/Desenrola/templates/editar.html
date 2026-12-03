@@ -38,7 +38,7 @@
 
                 <div class="input-group">
                     <label>Descrição</label>
-                    <textarea name="bio" rows="4" required>{{ perfil.bio }}</textarea>
+                    <textarea name="bio" style="resize: none;" placeholder="Conte um pouco sobre você.">{{ perfil.bio|default:"" }}</textarea>
                 </div>
                                 <div class="input-group">
                     <label>WhatsApp (opcional)</label>

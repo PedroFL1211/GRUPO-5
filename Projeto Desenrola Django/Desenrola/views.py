@@ -219,7 +219,7 @@ def editar_perfil_view(request):
             # 1. Salva os dados de texto do perfil
             perfil.nome = request.POST.get('nome')
             perfil.cidade = request.POST.get('cidade')
-            perfil.bio = request.POST.get('bio')
+            perfil.bio = request.POST.get('bio', '').strip()
             perfil.formato_troca = request.POST.get('formato_troca')
             perfil.save()
             
